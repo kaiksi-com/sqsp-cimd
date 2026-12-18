@@ -1,0 +1,11 @@
+{
+  "client_id": "https://kaiksi-com.github.io/sqsp-cimd/c1.json",
+  "client_name": "Kaiksi Research Client",
+  "client_uri": "https://kaiksi-com.github.io/sqsp-cimd/",
+  "redirect_uris": ["https://test.kaiksi.com:7443/cb"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp",
+  "application_type": "web"
+}
